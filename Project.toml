@@ -1,0 +1,28 @@
+[deps]
+About = "69d22d85-9f48-4c46-bbbe-7ad8341ff72a"
+AbstractTrees = "1520ce14-60c1-5f80-bbc7-55ef81b5835c"
+BenchmarkTools = "6e4b80f9-dd63-53aa-95a3-0cdb28fa8baf"
+CodeTracking = "da1fd8a2-8d9e-5ec2-8556-3022fb5608a2"
+Cthulhu = "f68482b8-f384-11e8-15f7-abe071a5a75f"
+DispatchDisplay = "697865e5-0eeb-4d58-8a52-6b25a5fe374f"
+GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
+InteractiveUtils = "b77e0a4c-d291-57a0-90e8-8db25a27a240"
+JET = "c3a54625-cd67-489e-a8e7-0a5a0ff4e31b"
+KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
+KrylovKit = "0b1a1467-8014-51b9-945f-bf0ae24f4b77"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Moshi = "2e0e35c7-a2e4-4343-998d-7ef72827ed2d"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+Quaternions = "94ee1d12-ae83-5a48-8b1c-48b8ff168ae0"
+QuizProtocol = "cd091dc1-2669-41c1-a33d-4e7b6aa0f66f"
+QuizStudent = "542c730c-60be-401a-967c-dfb3f54fd82c"
+Revise = "295af30f-e4ad-537b-8983-00126c2a3abe"
+SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+# Unregistered packages: pin their git sources here so resolution works even if
+# the Manifest is regenerated ([sources] is honored for the top-level project).
+[sources]
+DispatchDisplay = {url = "https://github.com/rayegun/DispatchDisplay.jl", rev = "main"}
+QuizProtocol = {url = "https://github.com/rayegun/QuizProtocol.jl", rev = "main"}
+QuizStudent = {url = "https://github.com/rayegun/QuizStudent.jl", rev = "main"}
